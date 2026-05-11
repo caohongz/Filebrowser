@@ -1,0 +1,21 @@
+{
+  "name": "@ppot/core",
+  "version": "0.1.0",
+  "description": "PPOT 核心模块：设备管理、认证、配置",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@ppot/types": "workspace:*",
+    "jsonwebtoken": "^9.0.2",
+    "deepmerge": "^4.3.1"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}

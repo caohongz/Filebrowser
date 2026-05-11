@@ -1,0 +1,19 @@
+{
+  "name": "ppot-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PPOT - Personal Platform One Transfer: 轻量化多设备数据统一同步托管系统",
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter server dev\" \"pnpm --filter web dev\"",
+    "build": "pnpm --filter './packages/**' build",
+    "server:dev": "pnpm --filter server dev",
+    "web:dev": "pnpm --filter web dev",
+    "install:all": "pnpm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "typescript": "^5.3.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.0"
+  }
+}

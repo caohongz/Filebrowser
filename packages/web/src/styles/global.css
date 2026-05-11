@@ -1,0 +1,148 @@
+/* PPOT 全局样式 - 深色主题 */
+
+:root {
+  --ppot-bg-primary: #1a1a2e;
+  --ppot-bg-card: #16213e;
+  --ppot-bg-input: #0f3460;
+  --ppot-accent: #6c5ce7;
+  --ppot-accent-light: #a29bfe;
+  --ppot-accent-hover: #5a4fcf;
+  --ppot-success: #00b894;
+  --ppot-warning: #fdcb6e;
+  --ppot-error: #e17055;
+  --ppot-text-primary: #e0e0e0;
+  --ppot-text-secondary: #a0a0b0;
+  --ppot-border: #2d2d4e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ppot-bg-primary);
+  color: var(--ppot-text-primary);
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* 覆盖 Element Plus 暗色主题变量 */
+.el-card {
+  background-color: var(--ppot-bg-card) !important;
+  border-color: var(--ppot-border) !important;
+  color: var(--ppot-text-primary) !important;
+}
+
+.el-card__header {
+  border-bottom-color: var(--ppot-border) !important;
+}
+
+.el-table {
+  background-color: var(--ppot-bg-card) !important;
+  color: var(--ppot-text-primary) !important;
+}
+
+.el-table th,
+.el-table tr {
+  background-color: var(--ppot-bg-card) !important;
+  color: var(--ppot-text-primary) !important;
+}
+
+.el-table td,
+.el-table th.el-table__cell {
+  border-bottom-color: var(--ppot-border) !important;
+}
+
+.el-dialog {
+  background-color: var(--ppot-bg-card) !important;
+  border: 1px solid var(--ppot-border);
+}
+
+.el-dialog__title {
+  color: var(--ppot-text-primary) !important;
+}
+
+.el-input__wrapper {
+  background-color: var(--ppot-bg-input) !important;
+  box-shadow: none !important;
+  border: 1px solid var(--ppot-border) !important;
+}
+
+.el-input__inner {
+  color: var(--ppot-text-primary) !important;
+  background-color: transparent !important;
+}
+
+.el-select .el-input__wrapper {
+  background-color: var(--ppot-bg-input) !important;
+}
+
+.el-tag--plain {
+  border-color: var(--ppot-accent) !important;
+  color: var(--ppot-accent-light) !important;
+  background-color: transparent !important;
+}
+
+/* 统计卡片样式 */
+.stat-card {
+  background: linear-gradient(135deg, var(--ppot-bg-card), rgba(108, 92, 231, 0.1));
+  border: 1px solid var(--ppot-border);
+  border-radius: 12px;
+  padding: 20px 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(108, 92, 231, 0.2);
+}
+
+.stat-card .stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--ppot-accent-light);
+  line-height: 1.2;
+}
+
+.stat-card .stat-label {
+  font-size: 13px;
+  color: var(--ppot-text-secondary);
+  margin-top: 4px;
+}
+
+/* 渐变按钮 */
+.btn-primary {
+  background: linear-gradient(135deg, var(--ppot-accent), var(--ppot-accent-hover));
+  border: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--ppot-accent-light), var(--ppot-accent));
+  opacity: 0.9;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ppot-bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ppot-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ppot-accent);
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@ppot/sync-engine",
+  "version": "0.1.0",
+  "description": "PPOT 同步引擎：事件驱动的数据同步调度器",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@ppot/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
